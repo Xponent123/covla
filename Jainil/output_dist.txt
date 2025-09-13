@@ -1,0 +1,1 @@
+Total number of frames left after distance check: 1602325
